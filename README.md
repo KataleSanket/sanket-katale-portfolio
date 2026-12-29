@@ -2,7 +2,7 @@
 
 A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. No frameworks, packages, or build step required.
 
-The design uses a transit-wayfinding visual language: an SVG route diagram ties together the .NET/Angular stack, Transfer Convey, Jenkins, and the travel and content-creation side.
+The design uses a transit-wayfinding visual language: an SVG route diagram ties together the .NET/Angular stack, Transfer Convey, and Jenkins delivery.
 
 ## Preview locally
 
@@ -16,10 +16,9 @@ Then visit `http://localhost:8000`.
 
 ## Before publishing (important)
 
-Content is based on `Sanket_Katale_SE.pdf`. One item is still marked with `TODO` in `index.html`:
+Content is based on `Sanket_Katale_SE.pdf`. All contact details are set; no placeholders remain.
 
-1. **Facebook and YouTube links** — replace the generic homepages with your real profile/channel URLs.
-2. **Optional:** add a profile photo or resume download link.
+**Optional:** add a profile photo or resume download link.
 
 ## Customising
 
