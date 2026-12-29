@@ -18,8 +18,7 @@ Then visit `http://localhost:8000`.
 
 Replace the placeholder details marked with `TODO` in `index.html` and `script.js`:
 
-1. **Email address** — `your.email@example.com` appears in `index.html` (Contact links and form note) and in `script.js` (`recipient`).
-2. **Social links** — update the LinkedIn, Facebook, YouTube, and GitHub URLs with your real profile/channel links.
+1. **Email and social links** — email, LinkedIn and GitHub are set. Replace the remaining generic Facebook and YouTube URLs in `index.html` with your real profile/channel links.
 3. **Transfer Convey** — refine the project description, your specific role, and the impact.
 4. **Optional:** add a profile photo, resume link, or more projects.
 

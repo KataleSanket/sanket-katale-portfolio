@@ -49,7 +49,7 @@
       const name = String(data.get("name") || "").trim();
       const email = String(data.get("email") || "").trim();
       const message = String(data.get("message") || "").trim();
-      const recipient = "your.email@example.com"; // TODO: replace with your real email
+      const recipient = "sanketckatale@gmail.com";
       const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
       const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
       window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
