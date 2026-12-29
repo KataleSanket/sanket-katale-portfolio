@@ -16,11 +16,10 @@ Then visit `http://localhost:8000`.
 
 ## Before publishing (important)
 
-Replace the placeholder details marked with `TODO` in `index.html` and `script.js`:
+Content is based on `Sanket_Katale_SE.pdf`. One item is still marked with `TODO` in `index.html`:
 
-1. **Email and social links** — email, LinkedIn and GitHub are set. Replace the remaining generic Facebook and YouTube URLs in `index.html` with your real profile/channel links.
-3. **Transfer Convey** — refine the project description, your specific role, and the impact.
-4. **Optional:** add a profile photo, resume link, or more projects.
+1. **Facebook and YouTube links** — replace the generic homepages with your real profile/channel URLs.
+2. **Optional:** add a profile photo or resume download link.
 
 ## Customising
 
